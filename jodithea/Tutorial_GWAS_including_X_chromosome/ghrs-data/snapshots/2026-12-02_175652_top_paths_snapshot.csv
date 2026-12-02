@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/jodithea/Tutorial_GWAS_including_X_chromosome/tree/main/06_Clumping,5,1
+/jodithea/Tutorial_GWAS_including_X_chromosome,2,2
+/jodithea/Tutorial_GWAS_including_X_chromosome/blob/main/02_QC/08_Prepare_Wrayner_checking_tool.sh,2,1
+/jodithea/Tutorial_GWAS_including_X_chromosome/blob/main/02_QC/07_Download_Wrayner_checking_tool.md,1,1
+/jodithea/Tutorial_GWAS_including_X_chromosome/blob/main/02_QC/09_Run_Wrayner_checking_tool.md,1,1
+/jodithea/Tutorial_GWAS_including_X_chromosome/blob/main/06_Clumping/01_SNP_list.sh,1,1
+/jodithea/Tutorial_GWAS_including_X_chromosome/blob/main/06_Clumping/02_Update_1000G_markername.sh,1,1
+/jodithea/Tutorial_GWAS_including_X_chromosome/blob/main/06_Clumping/03_Run_clumping.sh,1,1
+/jodithea/Tutorial_GWAS_including_X_chromosome/blob/main/06_Clumping/04_Clumping_results.sh,1,1
+/jodithea/Tutorial_GWAS_including_X_chromosome/tree/main/03_Imputation,1,1
