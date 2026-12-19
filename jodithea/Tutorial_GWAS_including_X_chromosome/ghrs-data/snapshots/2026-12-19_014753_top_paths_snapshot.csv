@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/jodithea/Tutorial_GWAS_including_X_chromosome,9,7
+/jodithea/Tutorial_GWAS_including_X_chromosome/tree/main/01_Data,4,1
+/jodithea/Tutorial_GWAS_including_X_chromosome/commits,3,2
+/jodithea/Tutorial_GWAS_including_X_chromosome/tree/main/02_QC,2,2
+/jodithea/Tutorial_GWAS_including_X_chromosome/blob/main/03_Imputation/03_Sex_data.sh,1,1
+/jodithea/Tutorial_GWAS_including_X_chromosome/blob/main/05_GWAS/04_GWAS.sh,1,1
+/jodithea/Tutorial_GWAS_including_X_chromosome/blob/main/Tutorial_flow_diagram_overview.png,1,1
+/jodithea/Tutorial_GWAS_including_X_chromosome/tree/main/03_Imputation,1,1
+/jodithea/Tutorial_GWAS_including_X_chromosome/tree/main/04_Ancestry_Checks,1,1
+/jodithea/Tutorial_GWAS_including_X_chromosome/tree/main/05_GWAS,1,1
