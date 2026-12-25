@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/jodithea/Sex_differences_genetics_depression,8,7
+/jodithea/Sex_differences_genetics_depression/tree/main/09_Mixer,8,1
+/jodithea/Sex_differences_genetics_depression/tree/main,4,3
+/jodithea/Sex_differences_genetics_depression/blob/main/13_Publication_figures/04_Pleiotropy/Create_figure.R,3,2
+/jodithea/Sex_differences_genetics_depression/blob/main/09_Mixer/01_munge_allSNPs.pbs,3,1
+/jodithea/Sex_differences_genetics_depression/blob/main/09_Mixer/02_mixer_fit1.pbs,3,1
+/jodithea/Sex_differences_genetics_depression/tree/main/03_Meta-analysis,2,1
+/jodithea/Sex_differences_genetics_depression/blob/main/01_GWAS/01_UKB_phenotype/UKB_sex_depression_fastGWA_final.html,1,1
+/jodithea/Sex_differences_genetics_depression/blob/main/03_Meta-analysis/Females/02_QC_format_metal_results.sh,1,1
+/jodithea/Sex_differences_genetics_depression/blob/main/06_LDSC/04_Rg/Females/01_LDSC_rg.sh,1,1
